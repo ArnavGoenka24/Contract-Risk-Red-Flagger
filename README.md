@@ -3,7 +3,8 @@ GenAI-Final-Project
 
 Upload a business contract and get a risk report: the tool finds 15 high-stakes clause types (auto-renewals, non-competes, liability caps, minimum purchase commitments and more), quotes them word for word, rates each one Low / Medium / High **for both parties**, and suggests fairer wording for risky clauses.
 
-Applied Generative AI (Columbia, Fall 2026) final project by Arnav Goenka
+Applied Generative AI (Columbia, Fall 2026) final project by Arnav Goenka, Kavya Jain and Jie Lin
+Note: commits from **ag5235** are mine (Arnav Goenka, Columbia GitHub account).
 
 **How it works**
 
